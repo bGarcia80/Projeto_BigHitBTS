@@ -31,21 +31,21 @@
             </button>
 
             <ul class="navegaMenu" id="navega-menu">
-                <li><a href="#topo">Home</a></li>
-                <li><a href="#sobre">Quem somos</a></li>
-                <li><a href="#integrantes">Integrantes</a></li>
-                <li><a href="#bt21">BT21</a></li>
-                <li><a href="#historia">Sobre o BTS</a></li>
-                <li><a href="#videos">Vídeos</a></li>
-                <li><a href="#musicas">Arirang</a></li>
+                <li><a href="#topo" data-key="nav_home">Home</a></li>
+                <li><a href="#sobre" data-key="nav_sobre">Quem somos</a></li>
+                <li><a href="#integrantes" data-key="nav_integrantes">Integrantes</a></li>
+                <li><a href="#bt21" data-key="nav_bt21">BT21</a></li>
+                <li><a href="#historia" data-key="nav_historico">Sobre o BTS</a></li>
+                <li><a href="#videos" data-key="nav_videos">Vídeos</a></li>
+                <li><a href="#musicas" data-key="nav_musicas">Arirang</a></li>
                 <li>
-                    <button type="button" class="btn-guia-army" id="btn-abrir-guia" aria-label="Códigos ARMY">
+                    <button type="button" class="btn-guia-army" id="btn-abrir-guia" aria-label="Códigos ARMY" data-key="btn_army">
                         💜 ARMY
                     </button>
                 </li>
                 <li>
                     <a href="https://bgarcia80.github.io/" target="_blank" rel="noopener noreferrer"
-                        class="btn-portfolio">
+                        class="btn-portfolio" data-key="nav_portfolio">
                         Portfólio
                     </a>
                 </li>
@@ -57,7 +57,7 @@
     <div class="modal-overlay" id="modal-comandos" aria-hidden="true">
         <div class="modal-caixa" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
             <div class="modal-cabecalho">
-                <h2 id="modal-titulo">💜 ARMY</h2>
+                <h2 id="modal-titulo" data-key="modal_titulo">💜 ARMY</h2>
                 <button type="button" class="btn-fechar-modal" id="btn-fechar-modal"
                     aria-label="Fechar janela">✕</button>
             </div>
@@ -91,8 +91,8 @@
 
                 <div class="banner-legenda">
                     <div>
-                        <span class="badge-bts">BIGHIT MUSIC • ARTIST</span>
-                        <h2>BTS — Galeria & Atualizações</h2>
+                        <span class="badge-bts" data-key="badge_music">BIGHIT MUSIC • ARTIST</span>
+                        <h2 data-key="slide_title">BTS — Galeria & Atualizações</h2>
                     </div>
                 </div>
             </div>
@@ -100,7 +100,7 @@
 
         <!-- SEÇÃO QUEM SOMOS / SOBRE A BIGHIT -->
         <section class="secao-sobre revelar" id="sobre">
-            <h1>Quem Somos</h1>
+            <h1 data-key="section_sobre">Quem Somos</h1>
 
             <div class="sobre-card">
                 <div class="sobre-logo-box" id="sobre-logo" title="Toque para alternar o lema">
@@ -108,7 +108,7 @@
                 </div>
 
                 <div class="sobre-texto">
-                    <span class="sobre-lema" id="sobre-lema">“Music & Artist for Healing”</span>
+                    <span class="sobre-lema" id="sobre-lema" data-key="lema">“Music & Artist for Healing”</span>
                     <p class="twofingers">
                         Fundada em 2005 por Bang Si-hyuk na Coreia do Sul e integrante da HYBE, a <strong>BIGHIT
                             MUSIC</strong> é uma gravadora e empresa de entretenimento dedicada a produzir músicas
@@ -125,21 +125,21 @@
                         <div class="destaque-item ativo"
                             data-detalhe="📅 Fundada em 1º de fevereiro de 2005 como Big Hit Entertainment, passou a se chamar BIGHIT MUSIC em 2021.">
                             <strong id="contador-ano">2005</strong>
-                            <span>Ano de fundação em Seul</span>
+                            <span data-key="ano_fundacao">Ano de fundação em Seul</span>
                         </div>
                         <div class="destaque-item"
                             data-detalhe="🏢 Atua como selo musical independente dentro da HYBE Corporation, focado em produção artística.">
-                            <strong>HYBE</strong>
-                            <span>Selo musical independente</span>
+                            <strong data-key="destaque_hybe">HYBE</strong>
+                            <span data-key="destaque_selo">Selo musical independente</span>
                         </div>
                         <div class="destaque-item"
                             data-detalhe="🌎 Seus artistas acumulam álbuns nº 1 na Billboard 200 e turnês esgotadas em estádios pelo mundo.">
-                            <strong>Global</strong>
-                            <span>Recordes e turnês mundiais</span>
+                            <strong data-key="destaque_global">Global</strong>
+                            <span data-key="destaque_recordes">Recordes e turnês mundiais</span>
                         </div>
                     </div>
 
-                    <p class="detalhe-destaque" id="detalhe-destaque">
+                    <p class="detalhe-destaque" id="detalhe-destaque" data-key="detalhe_fundacao">
                         📅 Fundada em 1º de fevereiro de 2005 como Big Hit Entertainment, passou a se chamar BIGHIT
                         MUSIC em 2021.
                     </p>
@@ -149,8 +149,8 @@
 
         <!-- SEÇÃO INTEGRANTES DO BTS -->
         <section class="secao-integrantes" id="integrantes">
-            <h1>Integrantes do BTS</h1>
-            <p class="integrantes-intro">Toque ou passe o cursor nos cards para interagir com os sete integrantes do
+            <h1 data-key="section_integrantes">Integrantes do BTS</h1>
+            <p class="integrantes-intro" data-key="intro_integrantes">Toque ou passe o cursor nos cards para interagir com os sete integrantes do
                 grupo.</p>
 
             <div class="integrantes-grid">
@@ -262,7 +262,7 @@
 
             <!-- BOTÃO FANCHANT GRUPO BTS -->
             <div class="bts-fanchant-acao revelar">
-                <button type="button" class="btn-fanchant-bts" id="btn-fanchant-bts">
+                <button type="button" class="btn-fanchant-bts" id="btn-fanchant-bts" data-key="btn_fanchant_bts">
                     💜 BTS!
                 </button>
             </div>
@@ -270,8 +270,8 @@
 
         <!-- SEÇÃO PERSONAGENS BT21 -->
         <section class="secao-bt21" id="bt21">
-            <h1>Universo BT21</h1>
-            <p class="integrantes-intro">Toque ou passe o cursor nos cards para conhecer e chamar cada personagem criado
+            <h1 data-key="section_bt21">Universo BT21</h1>
+            <p class="integrantes-intro" data-key="intro_bt21">Toque ou passe o cursor nos cards para conhecer e chamar cada personagem criado
                 pelo BTS.</p>
 
             <div class="integrantes-grid">
@@ -765,8 +765,8 @@
 
     <!-- RODAPÉ -->
     <footer>
-        <p>&copy; 2026 - Todos os direitos reservados - by Bruno</p>
-        <p>Site dedicado ao BTS e ao ARMY.</p>
+        <p data-key="footer_copyright">&copy; 2026 - Todos os direitos reservados - by Bruno</p>
+        <p data-key="footer_dedicado">Site dedicado ao BTS e ao ARMY.</p>
     </footer>
 
     <script src="script.js"></script>
